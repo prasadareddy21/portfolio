@@ -1,9 +1,11 @@
 POST {{host}}/property/save
 Content-Type: application/json
+Authorization: Basic siva21 12345
 
 {
   "id": 2,
     "addressL1": "Test 2",
+    "addressL2": "Test 2",
     "city": "Test 2",
     "state": "Test 1",
     "country": "test 1",

@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: 4.0.unit_table_creation
+      author: siva
+      changes:
+        - sqlFile:
+            path: ../6.0/table-user-create.sql
+            relativeToChangelogFile: true

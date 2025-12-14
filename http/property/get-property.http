@@ -1,3 +1,4 @@
 GET {{host}}/property/get?id=3
 Content-Type: application/json
+Authorization: Basic siva21 12345
 
